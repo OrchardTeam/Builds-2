@@ -1,0 +1,107 @@
+[
+  {
+    "id": "262295f",
+    "text": "auto building commits to html and now new commits list the commit they are in game",
+    "time": 1798259374
+  },
+  {
+    "id": "15ce967",
+    "text": "added mc font option in clickgui for colbster",
+    "time": 1798256293
+  },
+  {
+    "id": "679c3b1",
+    "text": "new buttons ect. redid all uis",
+    "time": 1798250916
+  },
+  {
+    "id": "2b4176d",
+    "text": "updated sp and mp screens",
+    "time": 1798249775
+  },
+  {
+    "id": "9f92643",
+    "text": "new clickgui, hud library, custom huds, new mods and hud colors",
+    "time": 1798233169
+  },
+  {
+    "id": "5a419d3",
+    "text": "made anchors longer reach",
+    "time": 1798214232
+  },
+  {
+    "id": "40fe32b",
+    "text": "added rectangles behind hud elements",
+    "time": 1798211085
+  },
+  {
+    "id": "137757f",
+    "text": "refractor velour for v2 update later",
+    "time": 1798202651
+  },
+  {
+    "id": "e3bb013",
+    "text": "fix wasm build, add scissor and music player",
+    "time": 1798156629
+  },
+  {
+    "id": "9b96403",
+    "text": "new clickgui w/ categories, search and stars, color picker, and svg icons",
+    "time": 1798143187
+  },
+  {
+    "id": "c58cbfb",
+    "text": "added reflex nextgen font renderer refractored under velour, also added svg renderer from nextgen refractored under velour, and created text box and a search bar components",
+    "time": 1798140489
+  },
+  {
+    "id": "119674b",
+    "text": "add menu blur",
+    "time": 1798131382
+  },
+  {
+    "id": "9b1c61f",
+    "text": "add bg blur to the hud editor",
+    "time": 1798128016
+  },
+  {
+    "id": "d70060f",
+    "text": "oops lmao forgot the shaders",
+    "time": 1798122717
+  },
+  {
+    "id": "054871f",
+    "text": "add glScissor aswell as upload Velour from Reflex Nextgen",
+    "time": 1798122478
+  },
+  {
+    "id": "f4ffc05",
+    "text": "fixed intellij making it be a direct like reflex.client instead of just the import? idk y it did that",
+    "time": 1798078719
+  },
+  {
+    "id": "326f575",
+    "text": "add click gui with right shift to toggle mods",
+    "time": 1798059533
+  },
+  {
+    "id": "7906a13",
+    "text": "add hud and load modules in module manager since old way was fucked",
+    "time": 1798057603
+  },
+  {
+    "id": "278daad",
+    "text": "add basic module system",
+    "time": 1798056404
+  },
+  {
+    "id": "227e6f7",
+    "text": "added Reflex.java and hooked it into startGame",
+    "time": 1797975501
+  },
+  {
+    "id": "0431543",
+    "text": "Add EaglercraftX 1.8 workspace",
+    "time": 1797973254
+  }
+]
