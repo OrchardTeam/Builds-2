@@ -1,5 +1,10 @@
 [
   {
+    "id": "7cf5a51",
+    "text": "perf changes experimental on ?webgpu (chunks batch & culled on gpu)",
+    "time": 1798337446
+  },
+  {
     "id": "ee1d08b",
     "text": "wispcraft and protocol changes as modules",
     "time": 1798324790
